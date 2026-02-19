@@ -1,0 +1,40 @@
+{
+  "run_timestamp": "2026-02-19T14:15:03.203965+00:00",
+  "mode": "parallel",
+  "elapsed_seconds": 12.098,
+  "test_case": {
+    "input": "What are the benefits of regular exercise?",
+    "actual_output": "Regular exercise improves cardiovascular health, strengthens muscles, boosts mental health by reducing anxiety and depression, helps maintain a healthy weight, and improves sleep quality. It also enhances cognitive function and can increase lifespan.",
+    "context": [
+      "Regular physical exercise has been shown to improve cardiovascular health by strengthening the heart and improving circulation.",
+      "Exercise helps in maintaining a healthy body weight and reducing the risk of chronic diseases such as diabetes and obesity.",
+      "Studies indicate that physical activity boosts mental health by reducing symptoms of anxiety and depression, and improving overall mood.",
+      "Consistent exercise improves sleep quality and duration, contributing to better overall well-being.",
+      "Research suggests that regular exercise can enhance cognitive function and may help in increasing overall lifespan."
+    ],
+    "retrieval_context": [
+      "Regular physical exercise has been shown to improve cardiovascular health by strengthening the heart and improving circulation.",
+      "Exercise helps in maintaining a healthy body weight and reducing the risk of chronic diseases such as diabetes and obesity.",
+      "Studies indicate that physical activity boosts mental health by reducing symptoms of anxiety and depression, and improving overall mood.",
+      "Consistent exercise improves sleep quality and duration, contributing to better overall well-being.",
+      "Research suggests that regular exercise can enhance cognitive function and may help in increasing overall lifespan."
+    ]
+  },
+  "metrics": [
+    {
+      "name": "HallucinationMetric",
+      "score": 0.0,
+      "reason": null
+    },
+    {
+      "name": "AnswerRelevancyMetric",
+      "score": 1.0,
+      "reason": null
+    },
+    {
+      "name": "FaithfulnessMetric",
+      "score": 1.0,
+      "reason": null
+    }
+  ]
+}
